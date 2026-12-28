@@ -1,0 +1,17 @@
+[msg MSG_000 [[x 0x80 0x80]]]
+[s]> Seu quarto...[n][w][e]
+
+[msg MSG_001 [Rise]]
+[s][bup 5 6 65535 1][vp 1 0 0 341]...Voltei.[n][w][e]
+[s]Este é o único lugar onde podemos[n]relaxar juntos...[n][w][e]
+[s]......[n][w][e]
+[s]Mas... ainda dá um pouco de vergonha...[n]ficar sozinhos assim...[n][w][e]
+[s]......[n][w][e]
+[s]......[n][w][e]
+[s]Então, eu quero deixar você cada vez[n]mais feliz...[n][w][e]
+
+[msg MSG_002]
+[s]> Você passou um longo tempo com Rise.[n][w][e]
+[s]> Você sente que o laço forte que tem[n]com Rise é insubstituível...[n][w][e]
+[s]> ......[n][w][e]
+[s]> Já escureceu, então você levou[n]Rise até a casa dela...[n][w][e]

@@ -1,0 +1,53 @@
+[msg MSG_000]
+[s][vp 1 0 0 0]> Algo está diferente do normal...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]> Você não vê Igor em lugar nenhum.[n][vAuto 65535][w][e]
+
+[msg MSG_001 [Margaret]]
+[s][bup 34 1 0 1][vp 1 0 0 6]Bem-vindo à Velvet Room.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 7]Pergunto-me quantas vezes já estivemos[n]assim, frente a frente.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 8]Pelo visto, nosso encontro teve mesmo[n]um propósito.[n][vAuto 65535][w][e]
+
+[msg MSG_002 [Margaret]]
+[s][bup 34 1 0 1][vp 1 0 0 9]Você se lembra...?[n][vAuto 65535][w][e]
+[s][vp 1 0 0 1]A Velvet Room é inseparável do coração[n]do convidado que nela adentra...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 2]A forma da sala e seus residentes são[n]escolhidos por meu mestre, conforme os[n]convidados e seu destino...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 3]Mas minha antecessora partiu deste[n]lugar por um motivo bem diferente.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 32]Ninguém ordenou que ela fosse embora...[n]Ela partiu por vontade própria, para[n]cumprir seus próprios objetivos.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 5]Algo assim não pode ocorrer aos[n]residentes da Velvet Room. Por isso,[n]desejei entender os motivos dela...[n][vAuto 65535][w][e]
+
+[msg MSG_003 [Margaret]]
+[s][bup 34 1 0 1][vp 1 0 0 16]Todos os residentes da Velvet Room têm[n]o destino de encontrar a si mesmos...[n]Era assim com ela também.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 17]Por que ela desistiu de repente de sua[n]busca...? Essa era minha maior dúvida.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 18]Mas pensando bem... Talvez minhas[n]premissas estivessem falhas.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 19]Talvez ela tenha achado sua resposta e,[n]por isso, deixado este lugar...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 20]Nesse caso, meu papel não é trazê-la[n]de volta às cegas.[n][vAuto 65535][w][e]
+
+[msg MSG_004 [Margaret]]
+[s][bup 34 1 0 1][vp 1 0 0 21]O que foi que ela obteve? E...[n]Quem sou eu?[n][vAuto 65535][w][e]
+[s][vp 1 0 0 22]O que eu receber de você muito[n]provavelmente me mostrará a resposta[n]para essas perguntas.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 23]Por isso o destino não trouxe alguém[n]que só fala, mas alguém que detém um[n]poder inigualável...[n][vAuto 65535][w][e]
+
+[msg MSG_005 [Margaret]]
+[s][bup 34 1 0 1][vp 1 0 0 24]Gostaria de lhe fazer um pedido. Não[n]como convidado de meu mestre, mas um[n]pedido pessoal meu a você.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 25]Você aceitaria lutar contra mim?[n][vAuto 65535][w][e]
+
+[msg MSG_006 [Margaret]]
+[s][bup 34 1 0 1][vp 1 0 0 26]Não vou forçá-lo, claro. Não há razão[n]para você ir tão longe.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 27]Afinal, se nos enfrentarmos...[n]eu poderia cortar o fio do seu destino.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 28]Mas encontros sempre mudam ambos os[n]lados. Se você sair vitorioso, com[n]certeza ganhará algo também.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 29]Por favor, pense bem na oferta antes de[n]tomar sua decisão.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 30]Se decidir aceitar meu pedido...[n]Traga isto até onde estarei esperando.[n][vAuto 65535][w][e]
+
+[msg MSG_007]
+[s][vp 1 0 0 0]> Você recebeu um convite de Margaret.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]> Obteve [item 3 1 1050].[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]> Diz: "Aguardo você nos confins do[n]Paraíso"...[n][vAuto 65535][w][e]
+
+[msg MSG_008 [Margaret]]
+[s][bup 34 1 0 1][vp 1 0 0 31]Aguardo ansiosamente nosso reencontro.[n][vAuto 65535][w][e]
+
+[msg MSG_009 [Margaret]]
+[s][bup 34 1 0 1][vp 1 0 0 12]Meu objetivo final era trazer aquela[n]tola de volta à razão e a este lugar.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 13]Para isso, eu precisava saber por que[n]ela partiu. E senti que a chave para[n]entender estava com você.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 14]Mas agora... estou ainda mais confusa.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 15]Não posso dizer se a escolha dela foi[n]realmente tola ou não...[n][vAuto 65535][w][e]

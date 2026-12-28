@@ -1,0 +1,67 @@
+[msg MSG_000 [[x 0x80 0x80]]]
+[s][vp 1 0 0 0]> Algo está diferente...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]> Igor não está em lugar nenhum...[n][vAuto 65535][w][e]
+
+[msg MSG_001 [Margaret]]
+[s][bup 34 1 0 1][vp 1 0 0 1272]Oh...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 1273]Com licença. Deseja alguma coisa aqui?[n][vAuto 65535][w][e]
+[s][vp 1 0 0 1274]Mmm... Como pode ver, meu mestre está[n]ausente no momento.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 1275]Se não for algo urgente, lamento pedir[n]que volte mais tar--[n][vAuto 65535][w][e]
+
+[msg MSG_002 [Margaret]]
+[s][bup 34 1 0 1][vp 1 0 0 1276]Não, isso não seria adequado.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 1277]Esta sala está ligada ao seu destino.[n]Nada aqui acontece sem motivo...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 1278]Deve haver um significado em nos[n]encontrarmos aqui a sós.[n][vAuto 65535][w][e]
+
+[msg MSG_003 [Margaret]]
+[s][bup 34 2 0 1][vp 1 0 0 1279]Bem-vindo à Velvet Room.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 1280]Sou Margaret.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 1281]Sou aquela que rege o poder, convidada[n]para cá após o súbito desaparecimento[n]de minha antecessora.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 1282]Talvez você seja o primeiro a ser[n]recebido aqui por outra pessoa que não[n]o meu mestre.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 1283]A Velvet Room é inseparável do coração[n]de seu convidado...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 1284]A forma da sala e seus moradores são[n]escolhidos pelo meu mestre, conforme o[n]número de convidados e seu destino...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 1285]Podemos conversar?[n][vAuto 65535][w][e]
+[s][vp 1 0 0 1286]Sinto que é para isso que fui chamada.[n][vAuto 65535][w][e]
+
+[msg MSG_004 [[x 0x80 0x80]]]
+[s][vp 1 0 0 0]> Um leve sorriso surgiu no rosto de[n]Margaret.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]> Seus olhos têm um toque de ternura,[n]diferente do olhar habitual...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]> Você sente um leve laço se formando[n]entre você e Margaret...[n][vAuto 65535][w][e]
+
+[msg MSG_005 [Margaret]]
+[s][bup 34 1 0 1][vp 1 0 0 0]Parece que você já possui vários[n]"Vínculos Sociais".[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]Encontros repetidos, palavras repetidas...[n]Ao aprofundarem a compreensão mútua,[n]seus laços se fortalecem.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]Mas às vezes o coração se abala mais[n]com um único ato do que com mil palavras.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]Você compreende?[n][vAuto 65535][w][e]
+
+[sel SEL_006 top]
+[s]"Mais ou menos."[e]
+[s]"Na verdade não."[e]
+
+[msg MSG_007 [Margaret]]
+[s][bup 34 1 0 1][vp 1 0 0 0]Hmhm...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]O encontro de hoje poderia ser visto[n]como esse único ato.[n][vAuto 65535][w][e]
+
+[msg MSG_008 [Margaret]]
+[s][bup 34 1 0 1][vp 1 0 0 0]Decidi.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]O fio do destino que você segue...[n]Envolva-me nele também.[n][vAuto 65535][w][e]
+
+[msg MSG_009 [Margaret]]
+[s][bup 34 2 0 1][vp 1 0 0 0]Talvez um novo laço seja tecido.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]Há algo que eu queria saber, e você é[n]o primeiro convidado que recebi aqui...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]Diante deste encontro na ausência de[n]meu mestre... Hm.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]Acredito que ambos somos especiais um[n]para o outro...[n][vAuto 65535][w][e]
+
+[msg MSG_010 [[x 0x80 0x80]]]
+[s][vp 1 0 0 0]> Margaret está sorrindo...[n][vAuto 65535][w][e]
+
+[msg MSG_011 [Margaret]]
+[s][bup 34 1 0 1][vp 1 0 0 0]Quero saber mais sobre você.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]Primeiro, quero que me mostre sua rara[n]habilidade com Personas.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]Deixe-me ver...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]Mostre-me um [clr 1]Ippon-Datara[clr 0] que conheça[n][clr 1]Sukukaja[clr 0].[n][vAuto 65535][w][e]
+
+[msg MSG_012 [Margaret]]
+[s][bup 34 2 0 1][vp 1 0 0 0]O coração se abala mais com um único[n]ato do que com mil palavras...[n]Já se esqueceu?[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]Hmhm, então tenho algo por que esperar.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 1287]Desejo-lhe tudo de bom.[n][vAuto 65535][w][e]

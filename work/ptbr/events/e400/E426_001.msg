@@ -1,0 +1,13 @@
+[msg MSG_000]
+[s][vp 1 0 0 0]> E...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]> O tempo passou... e a primavera chegou.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]> É a véspera da sua volta para a[n]cidade grande...[n][vAuto 65535][w][e]
+
+[msg MSG_001]
+[s][vp 1 0 0 0]> Os amigos com quem você lutou estarão[n]sempre perto, não importa a distância[n]que separe vocês...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]> Juntos, vocês superaram muitas provas,[n]e a paz que tanto esperavam voltou...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]> Embora o frio extremo tenha aliviado[n]um pouco, o inverno nesta região ainda[n]é rigoroso.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]> Mas os dias passados com os amigos com[n]quem você encarou a verdade são sempre[n]calorosos.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]> E...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]> O tempo passou... e a primavera chegou.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]> É a véspera da sua volta para a[n]cidade grande...[n][vAuto 65535][w][e]

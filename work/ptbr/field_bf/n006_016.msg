@@ -1,0 +1,63 @@
+[msg SCR_MSG_HURUHON_001 [Estudante]]
+[s]Acha essa árvore estranha? É a única[n]árvore aqui no meio do nada.[n][w][e]
+[s]Será algum tipo de memorial ou algo[n]assim?[n][w][e]
+
+[msg SCR_MSG_HURUHON_002 [Estudante]]
+[s]Mas olhando bem, é um pé de caqui![n]Será que vai dar fruta logo!?[n]Mal posso esperar![n][w][e]
+
+[msg SCR_MSG_HURUHON_003 [Estudante]]
+[s]Vão cortar aquele pé de caqui![n]Que desperdício![n][w][e]
+[s]...Caqui... Que delícia...[n][w][e]
+
+[msg SCR_MSG_HURUHON_004 [Estudante]]
+[s]Tão juntando assinaturas pra não[n]cortarem o pé de caqui![n][w][e]
+[s]Será que todo mundo gosta tanto de[n]caqui quanto eu?[n][w][e]
+[s]Er... ou talvez seja só uma árvore[n]importante.[n][w][e]
+
+[msg SCR_MSG_HURUHON_005 [Estudante]]
+[s]Eu vi... Um velho arrancou um caqui[n]e levou embora.[n][w][e]
+[s]Inacreditável! Nem deve tá maduro[n]ainda![n][w][e]
+
+[msg SCR_MSG_IRAI_ODEN [Estudante]]
+[s]Espera aí! Você![n][w][e]
+[s]Que suco é esse aí? É aquele sabor[n]limitado que lançaram em Kyoto,[n]não é?[n][w][e]
+[s]Nossa, esse aí é bem bom.[n][w][e]
+[s]Eu não gosto muito dos sucos daqui,[n]são meio estranhos.[n][w][e]
+[s]Você já viu este [item 3 0 4151][n]antes?[n][w][e]
+[s]É um bem raro, edição limitada[n]de outono.[n][w][e]
+[s]Você quer? Ou melhor, topa comprar?[n][w][e]
+[s]Se você precisa mesmo dele, acho que[n]posso vender por 5.000 ienes.[n][w][e]
+
+[sel SCR_MSG_IRAI_ODEN_SEL top]
+[s]Comprar por 5.000 ienes[e]
+[s]Deixa pra lá[e]
+
+[msg SCR_MSG_IRAI_ODEN_NOMONE [Estudante]]
+[s]> Você não tem dinheiro suficiente...[n][hideSpeaker][e]
+[s]Não tem o suficiente? Poxa, que pena.[n][w][e]
+[s]Sempre ande com dinheiro pro suco.[n]Dinheiro de suco é mais importante[n]que dinheiro de comida![n][w][e]
+
+[msg SCR_MSG_IRAI_ODEN_GET [Estudante]]
+[s]Uau! Não achei que você ia pagar[n]tudo isso por ele...[n][w][e]
+[s]Você é maníaco por suco. Um viciado![n][w][e]
+[s]Mas valeu! Posso usar isso pra comprar[n]sucos ainda mais raros![n][w][e]
+[s][giveitem 4151 1]> Obteve [item 3 0 4151].[n][hideSpeaker][e]
+[s]Se você é mesmo fã de suco, aposto[n]que já sabe disso, mas...[n][w][e]
+[s]Se usar aqueles caquis pra fazer suco,[n]todo fanático do país vai vir correndo.[n][w][e]
+
+[msg SCR_MSG_IRAI_ODEN_DONTHA [Estudante]]
+[s]Kansai, é? Deve dar uns 10.000 ienes[n]no ônibus da madrugada?[n][w][e]
+[s]Aff... Quanto será que isso vai me[n]custar...?[n][w][e]
+[s]...Pois não?[n][w][e]
+[s]Ah, você também é fã de suco, é?[n][w][e]
+[s]Então aposto que tá decepcionado[n]com o que vendem por aqui.[n][w][e]
+[s]A última moda dos sucos é a edição[n]limitada de Kansai![n][w][e]
+[s]> Parece que ela não vai se interessar[n]por nenhum suco vendido na cidade...[n][hideSpeaker][e]
+
+[msg SCR_MSG_IRAI_ODEN_DONTHA_2 [Estudante]]
+[s]Kansai, é? Deve dar uns 10.000 ienes[n]no ônibus da madrugada?[n][w][e]
+[s]Aff... Quanto será que isso vai me[n]custar...?[n][w][e]
+[s]Suco limitado de Kansai... Tá fora[n]do meu alcance, né...[n][w][e]
+
+[msg SCR_MSG_IRAI_ODEN_NO [Estudante]]
+[s]É, imaginei que não. Você não deve[n]ser um entusiasta de verdade.[n][w][e]

@@ -1,0 +1,5 @@
+[msg MSG_000]
+[s][vp 1 0 0 0]> ......?[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]> Você sente um pouco de tontura...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]> Será que pegou um resfriado...?[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]> Você decide descansar hoje...[n][vAuto 65535][w][e]

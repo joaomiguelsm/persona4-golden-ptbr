@@ -1,0 +1,61 @@
+[msg MSG_000 [[x 0x80 0x80]]]
+[s]> Clube de teatro do Colégio Yasogami...[n][w][e]
+[s]> Yumi está aqui...[n][w][e]
+
+[msg MSG_001 [Yumi]]
+[s][bup 30 4 3 1][fName]-kun...[n][w][e]
+[s]Eu sabia que você viria... Hehe.[n][w][e]
+[s]Vim aqui hoje para entregar uma coisa[n]e... senti uma onda de nostalgia.[n][w][e]
+[s]A gente participava desse clube juntos...[n][w][e]
+[s]......[n][w][e]
+[s]Você vai embora amanhã, né?[n][w][e]
+
+[msg MSG_002 [Yumi]]
+[s][bup 30 4 3 1]Eu tenho uma coisa para te dizer.[n][w][e]
+
+[msg MSG_003 [Yumi]]
+[s][bup 30 4 3 1]Ainda não organizei direito os meus[n]pensamentos... Mas quero que você ouça[n]o que tenho a dizer.[n][w][e]
+[s]Porque foi você quem mudou o meu jeito[n]de pensar, [fName]-kun...[n][w][e]
+
+[msg MSG_004 [Yumi]]
+[s][bup 30 1 3 1]Estou pensando em entrar para o grêmio[n]estudantil. Achei que devia fazer algo[n]pela minha escola.[n][w][e]
+[s]Quero participar um pouco da política[n]local também. Heheh... A cidade está[n]votando se mantém as máscaras de gás.[n][w][e]
+[s]Entendo por que as pessoas não querem[n]vê-las nunca mais... Mas e se a névoa[n]voltar, sabe?[n][w][e]
+[s][bup 30 2 3 1]Ah, e comecei a trabalhar na Junes.[n]Sou caixa na praça de alimentação.[n][w][e]
+[s]Também queria experimentar outros clubes[n]da escola. Pra ser sincera, queria voltar[n]para o clube de teatro.[n][w][e]
+[s]......[n][w][e]
+[s][bup 30 1 3 1]Eu... eu quero ver e sentir o mundo[n]em que eu vivo.[n][w][e]
+[s]Então planejo tentar o máximo de coisas[n]que puder, enquanto as oportunidades[n]estiverem aí.[n][w][e]
+
+[msg MSG_005 [Yumi]]
+[s][bup 30 1 3 1]Andei pensando no que eu deveria fazer[n]da minha vida.[n][w][e]
+[s]Quero dizer, quero descobrir qual é o[n]significado real da minha vida.[n]Por que meus pais me colocaram no mundo.[n][w][e]
+[s]Só que, se eu descobrir, não posso me[n]contentar só com essa resposta.[n][w][e]
+[s]Tenho que fazer algo com isso. Fazer algo[n]pelas pessoas que vão viver depois de mim...[n][w][e]
+
+[msg MSG_006 [Yumi]]
+[s][bup 30 2 3 1]Acredito que o objetivo da vida é... passar[n]coisas adiante para o máximo de pessoas.[n][w][e]
+[s]Não se trata de herdar sangue ou continuar[n]a linhagem. É mais como passar as suas[n]memórias adiante.[n][w][e]
+
+[msg MSG_007 [Yumi]]
+[s][bup 30 2 3 1]E já que meu pai passou as dele para mim...[n]tenho que fazer o mesmo pelas futuras[n]gerações.[n][w][e]
+
+[msg MSG_008 [Yumi]]
+[s][bup 30 1 3 1][vp 1 0 0 994]Vou dar o meu melhor para que minha vida[n]"dê frutos".[n][w][e]
+[s]......[n][w][e]
+[s][bup 30 4 3 1]Espero que você volte para me ver de novo.[n][w][e]
+
+[msg MSG_009 [Yumi]]
+[s][bup 30 2 3 1]...Talvez eu devesse começar arrumando[n]um namorado.[n][w][e]
+[s][vp 1 0 0 994]Quer dizer, não posso ficar com você,[n]já que você vai embora.[n][w][e]
+[s]E, além do mais, você saiu correndo quando[n]eu te chamei daquela vez![n][w][e]
+[s][bup 30 4 3 1]...Mas duvido que eu vá achar alguém tão[n]bom quanto você, [fName]-kun...[n][w][e]
+
+[msg MSG_010 [Yumi]]
+[s][bup 30 2 3 1]...Espero que a gente possa se ver de novo.[n]Se cuide.[n][w][e]
+[s]O quanto eu me importo com você não vai[n]mudar, não importa o quão longe a gente[n]esteja.[n][w][e]
+[s]Não estaremos sozinhos... Tchau.[n][w][e]
+
+[msg MSG_011 [[x 0x80 0x80]]]
+[s]> O sorriso animado de Yumi te anima.[n][w][e]
+[s]> Você sente um laço forte entre você[n]e Yumi...[n][w][e]

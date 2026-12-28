@@ -1,0 +1,60 @@
+[sel YESNO_SEL top]
+[s]Sim[e]
+[s]Não[e]
+
+[msg GAS_141 [Rise]]
+[s]Q-Que lugar é esse...? Não parece em[n]nada com as outras áreas...[n][w][e]
+[s]Sempre que entrávamos para salvar alguém,[n]eu sentia um coração agitado e o quanto[n]estava instável...[n][w][e]
+[s]Mas aqui não tem nada disso...[n]Será que essa tal de Izanami não tem[n]coração ou algo assim...?[n][w][e]
+[s]Quem é ela...? Enfim, cuidado, Senpai![n][w][e]
+
+[msg GAS_142_1 [Izanami's voice]]
+[s]*risada*[n][w][e]
+[s]Não acredito que vieram sem se encolher[n]de medo... É coragem ou ignorância...?[n][w][e]
+[s]Pois bem... Estarei esperando por vocês[n]no fim de Yomotsu Hirasaka...[n][w][e]
+
+[msg GAS_142_2 [Rise]]
+[s]Aquela era a Izanami!?[n][w][e]
+[s]N-Não vamos surtar... Vamos, Senpai![n][w][e]
+
+[msg GAS_144_1 [Izanami's voice]]
+[s]...Então chegaram a salvo até aqui.[n][w][e]
+[s]Desespero, vazio e esperança...[n]Essas são as três qualidades com que[n]escolhi aqueles que vêm de fora...[n][w][e]
+[s]Você mostrou a maior firmeza entre os[n]três; eu não esperaria menos.[n][w][e]
+[s]Sendo assim... testarei o seu poder[n]pessoal e diretamente.[n][w][e]
+
+[msg GAS_144_2 [Rise]]
+[s]"As três qualidades"... Será que ela falou[n]do Senpai, do Namatame e do Adachi...?[n][w][e]
+[s]Izanami viu essas qualidades neles...?[n]Que tipo de poder ela tem...?[n][w][e]
+
+[msg GAS_145_1 [Izanami's voice]]
+[s]Não acredito que ainda esteja sereno,[n]mesmo tendo entrado tanto no meu reino...[n][w][e]
+[s]Um não teve olhos para ver as coisas[n]como eram, e não despertou o seu[n]poder...[n][w][e]
+[s]Outro escolheu desviar o olhar da[n]verdade, e deixou o mal corromper o[n]seu poder desperto...[n][w][e]
+[s]Mas este... Chegou até aqui e ainda[n]anseia pela verdade...[n]Ainda continua lutando...[n][w][e]
+
+[msg GAS_145_2 [Rise]]
+[s]Parece que a Izanami está surpresa com o[n]poder do Senpai... mesmo tendo sido ela[n]quem o despertou.[n][w][e]
+[s]Será que o poder do Senpai superou as[n]expectativas dela...?[n][w][e]
+
+[msg GAS_147_1 [Izanami's voice]]
+[s]Quanta tolice... Mesmo que descubram a[n]verdade, as pessoas não acharão alegria.[n][w][e]
+[s]...O melhor para a humanidade é devolver[n]o mundo ao vazio original, onde não[n]precisarão fugir da verdade.[n][w][e]
+[s]Só existirá névoa densa e sombras[n]contorcidas--uma tranquilidade chamada[n]paz, que durará para sempre.[n][w][e]
+[s]Tudo foi desejado e escolhido pela[n]humanidade. Eu seguirei a decisão[n]deles.[n][w][e]
+
+[msg GAS_147_2 [Rise]]
+[s]Névoa densa e sombras contorcidas...?[n]Então no fim ela vai acabar com o[n]nosso mundo...?[n][w][e]
+[s]Não fazemos ideia do que vamos enfrentar...[n][w][e]
+[s]...Mas temos que impedir seja lá o que[n]a Izanami tem em mente![n][w][e]
+
+[msg GAS_148_1 [Izanami's voice]]
+[s]Você vai resistir até o fim, não é...?[n][w][e]
+[s]...Então lutarei pelo "bem da[n]humanidade" com toda a minha força.[n][w][e]
+[s]Vocês são poucos contra o desejo de[n]muitos. Sua força é espantosa, mas[n]vocês são exceções.[n][w][e]
+[s]Em breve chegarão onde estou.[n][w][e]
+[s]Agora... venham.[n][w][e]
+
+[msg GAS_148_2 [Rise]]
+[s]Como ela acabou de dizer, sinto uma[n]reação forte logo ali na frente...[n][w][e]
+[s]Essa é mesmo a batalha final...[n]Fica atento, Senpai![n][w][e]

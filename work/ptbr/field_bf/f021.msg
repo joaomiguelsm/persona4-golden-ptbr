@@ -1,0 +1,60 @@
+[sel YESNO_SEL top]
+[s]Sim[e]
+[s]Não[e]
+
+[sel GO_SEL top]
+[s]Ir[e]
+[s]Não ir[e]
+
+[sel RETUEN_SEL top]
+[s]Voltar para a entrada[e]
+[s]Ficar aqui[e]
+
+[sel PORTAL_SEL top]
+[s]Continuar do 19o andar[e]
+[s]Continuar do 18o andar[e]
+[s]Continuar do 17o andar[e]
+[s]Continuar do 16o andar[e]
+[s]Continuar do 15o andar[e]
+[s]Continuar do 14o andar[e]
+[s]Continuar do 13o andar[e]
+[s]Continuar do 12o andar[e]
+[s]Continuar do 11o andar[e]
+[s]Continuar do 10o andar[e]
+[s]Ir para Magatsu Inaba[e]
+[s]Continuar do Mundo 6[e]
+[s]Continuar do Mundo 5[e]
+[s]Continuar do Mundo 4[e]
+[s]Continuar do Mundo 3[e]
+[s]Continuar do Mundo 2[e]
+[s]Continuar do Mundo 1[e]
+[s]Ir para Magatsu Inaba[e]
+[s]Ir para Magatsu Inaba[e]
+[s]Sair[e]
+
+[msg USE_PORTAL]
+[s]Para onde você vai?[n][w][e]
+
+[msg CHECK_RISE [Rise]]
+[s][bup 5 10 65535 1]Você vai ficar bem sozinho, Senpai?[n][w][e]
+
+[msg GO_RISE [Rise]]
+[s][bup 5 10 65535 1]Pronto? Boa sorte![n][w][e]
+
+[msg RETURN_RISE_1 [Rise]]
+[s][bup 5 10 65535 1]Bem-vindo de volta! Quer sair agora?[n][w][e]
+
+[msg RETURN_RISE_2 [Rise]]
+[s][bup 5 10 65535 1]Bom trabalho, Senpai. Achou pistas?[n][w][e]
+
+[msg RETURN_RISE_TRAP [Rise]]
+[s][bup 5 14 65535 1]Hã? Não acredito, te mandaram de volta...?[n][w][e]
+[s][bup 5 12 65535 1]Ah, que idiota! Isso me deixa furiosa![n][w][e]
+[s]Senpai, mantém o foco, puxa![n][w][e]
+
+[msg TEST_MSG]
+[s]test[n][w][e]
+
+[msg DEBUG_CHK_NPC]
+[s]High: [var 0][n]Low: [var 1][n]Placeable number of NPC: [var 2][n][w][e]
+[s]Yosuke: [var 3]/Chie: [var 4]/Yukiko: [var 5][n]Kanji: [var 6]/Naoto: [var 7]/Kuma: [var 8]/Fox: [var 9][n](Disposition of each character)[n][w][e]

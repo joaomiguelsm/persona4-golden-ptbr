@@ -1,0 +1,137 @@
+[msg MSG_000 [[x 0x80 0x80]]]
+[s]> A colina com vista para a cidade...[n][w][e]
+[s]> Você veio aqui a pedido de Rise,[n]já que ela diz gostar deste lugar...[n][w][e]
+
+[msg MSG_001 [Rise]]
+[s][bup 5 1 65535 1]Quando cheguei na cidade, eu costumava[n]sentar aqui sem fazer nada...[n][w][e]
+
+[msg MSG_002 [Rise]]
+[s][bup 5 1 65535 1]Eu só ficava ouvindo o som do rio,[n]o som dos pássaros, o som da chuva...[n][w][e]
+[s][bup 5 4 65535 1]Eu sentia que podia esquecer a "Risette"[n]e me encontrar de verdade assim...[n][w][e]
+[s]Mas...[n][w][e]
+
+[msg MSG_003 [Rise]]
+[s][bup 5 1 65535 1]Senpai, você já pensou que está se[n]forçando demais, ou que só estava[n]atuando...?[n][w][e]
+
+[sel SEL_004 top]
+[s]"O tempo todo."[e]
+[s]"Às vezes..."[e]
+[s]"Na verdade, não."[e]
+
+[msg MSG_005 [Rise]]
+[s][bup 5 2 65535 1][vp 1 0 0 346]Sério...? Então talvez você seja um[n]ator ainda melhor do que eu.[n][w][e]
+[s]Mas entendo... Você também já passou[n]por muita coisa...[n][w][e]
+[s][f 4 7 0 0 0][speaker][x 0x80 0x80][n][slAffinity 3 15 10]> Parece que Rise ficou um pouco aliviada.[n][w][e]
+
+[msg MSG_006 [Rise]]
+[s][bup 5 1 65535 1][vp 1 0 0 329]Entendo... Acho que faz sentido...[n][w][e]
+[s]Ninguém consegue ser seu "eu normal"[n]o tempo todo, né?[n][w][e]
+[s][f 4 7 0 0 0][speaker][x 0x80 0x80][n][slAffinity 3 5 10]> Rise sorri tristemente.[n][w][e]
+
+[msg MSG_007 [Rise]]
+[s][bup 5 5 65535 1][vp 1 0 0 313]Hmmm, então esse é o seu eu normal[n]agora?[n][w][e]
+[s]Tem certeza?[n][w][e]
+[s]*risinho* Só estou brincando.[n]Mas isso é incrível.[n][w][e]
+[s][f 4 7 0 0 0][speaker][x 0x80 0x80][n][slAffinity 3 5 10]> Parece que Rise está impressionada...[n][w][e]
+
+[msg MSG_008 [Rise]]
+[s][bup 5 1 65535 1]Sinto que finalmente consegui relaxar[n]depois de vir para Inaba.[n][w][e]
+[s]Conhecer todos vocês, rirmos juntos...[n]Cuidar da loja, ler quadrinhos,[n]brincar com o gato...[n][w][e]
+[s]...Quando eu estava na casa dos meus pais,[n]tinha que ficar me comportando o tempo todo...[n][w][e]
+[s]Ah, mas a vovó não me pergunta nada.[n]Sabe, tipo por que eu parei ou o que[n]estou pensando em fazer agora...[n][w][e]
+
+[msg MSG_009 [Rise]]
+[s][bup 5 4 65535 1]Ela só fala de tofu. Ela diz...[n]que eu sou como tofu.[n][w][e]
+[s]Tive que perguntar o que isso queria dizer.[n][w][e]
+[s]Do jeito que ela explicou... O tofu parece[n]fraco e frágil, mas na verdade é bem[n]resistente.[n][w][e]
+[s]Mesmo se destacando por não ser igual a[n]nenhuma outra comida, ele combina com[n]qualquer receita ou sabor...[n][w][e]
+[s]O tofu é incrível.[n][w][e]
+[s]Eu não sou nada assim...[n][w][e]
+[s]......[n][w][e]
+
+[msg MSG_010 [Rise]]
+[s][bup 5 4 65535 1]Eu...[n][w][e]
+[s]Na verdade, eu sofria bullying na escola[n]antes da minha estreia...[n][w][e]
+[s]Eu não era boa de conversa e sempre[n]ficava olhando para o chão...[n][w][e]
+
+[msg MSG_011 [Rise]]
+[s][bup 5 1 65535 1]Eu ficava sozinha o tempo inteiro...[n][w][e]
+[s]Mas eu não via problema nisso.[n]Ninguém esperava nada de mim.[n][w][e]
+[s]E aí... a inscrição que um parente meu[n]mandou sem me contar passou na[n]primeira audição.[n][w][e]
+
+[msg MSG_012 [Rise]]
+[s][bup 5 4 65535 1]Eu não tinha interesse em ser idol, mas...[n]queria uma chance de mudar a mim mesma.[n][w][e]
+[s]E, por puro acaso, eu ganhei.[n][w][e]
+[s]Haha... Quando aconteceu, entrei em pânico,[n]pensando se não devia recusar[n]a oferta deles.[n][w][e]
+[s]Aí eu pensei... se eu aparecesse na TV,[n]poderia fazer amigos...[n][w][e]
+[s]Esse foi literalmente o único motivo[n]de eu ter seguido em frente...[n][w][e]
+
+[msg MSG_013 [Rise]]
+[s][bup 5 4 65535 1]Depois de um tempo... percebi uma coisa.[n][w][e]
+[s]A pessoa que todo mundo gosta, que[n]cumprimentam na rua? Essa não sou[n]eu de verdade.[n][w][e]
+[s]É da Risette que todo mundo gosta...[n]A personagem fictícia que venderam[n]para o público.[n][w][e]
+
+[msg MSG_014 [Rise]]
+[s][bup 5 1 65535 1]...Com você é a mesma coisa, não é?[n][w][e]
+
+[msg MSG_015 [Rise]]
+[s][bup 5 1 65535 1]Não precisa negar...[n]Eu não vou ficar brava.[n][w][e]
+[s]Você está comigo agora porque eu sou[n]a Risette, né?[n][w][e]
+
+[sel SEL_016 top]
+[s]"É isso mesmo."[e]
+[s]"Não."[e]
+[s]"Não sei..."[e]
+
+[msg MSG_017 [Rise]]
+[s][bup 5 4 65535 1]É...[n][w][e]
+[s][vp 1 0 0 314]Acho que eu deveria dizer... que estou feliz[n]por ser a Risette, né?[n][w][e]
+[s][f 4 7 0 0 0][speaker][x 0x80 0x80][n]> Rise dá um sorriso amargo...[n][w][e]
+
+[msg MSG_018 [Rise]]
+[s][bup 5 2 65535 1]......[n][w][e]
+[s][vp 1 0 0 356]Desculpa. Não foi uma pergunta justa.[n][w][e]
+[s]...Mas fico feliz que você tenha dito isso.[n][w][e]
+[s][f 4 7 0 0 0][speaker][x 0x80 0x80][n][slAffinity 3 5 10]> Rise sorri fracamente...[n][w][e]
+
+[msg MSG_019 [Rise]]
+[s][bup 5 5 65535 1]N-Nossa, fiquei meio surpresa...[n][w][e]
+[s]Você passa essa imagem de ser forte,[n]então não esperava ouvir isso...[n][w][e]
+[s]Mas entendo... Você só é um ano mais velho[n]que eu, né?[n][w][e]
+[s]Eu nunca tinha pensado nisso...[n][w][e]
+[s][f 4 7 0 0 0][speaker][x 0x80 0x80][n][slAffinity 3 15 10]> Rise sorri sem graça.[n][w][e]
+
+[msg MSG_020 [Rise]]
+[s][bup 5 1 65535 1]Quando voltei para a escola depois da[n]minha estreia, ninguém mais mexeu comigo...[n][w][e]
+[s]Fiquei feliz no começo, com gente que eu[n]nem conhecia vindo falar comigo...[n][w][e]
+[s]Mas eles não estavam interessados na[n]Rise Kujikawa...[n][w][e]
+[s]Eles queriam andar com a Risette.[n][w][e]
+[s]O bullying parou, mas... parecia que[n]nenhum deles via quem eu sou de verdade.[n][w][e]
+
+[msg MSG_021 [Rise]]
+[s][bup 5 4 65535 1]No fundo do coração, eu sempre pensei...[n]"Essa não sou eu de verdade..."[n][w][e]
+[s]Engraçado, né? Fui eu quem quis mudar,[n]e mesmo assim...[n][w][e]
+
+[msg MSG_022 [Rise]]
+[s][bup 5 2 65535 1]Mas nada disso importa agora! Chega[n]de ser a Risette![n][w][e]
+[s]Agora eu tenho pessoas que conhecem[n]a minha verdadeira eu.[n][w][e]
+[s]E ainda tenho um poder que ajuda todo[n]mundo... Eu adoro isso![n][w][e]
+[s]Desta vez, vou mudar para uma Rise[n]de quem todo mundo possa gostar![n][w][e]
+[s]Fique de olho nela, Senpai![n][w][e]
+
+[msg MSG_023 [[x 0x80 0x80]]]
+[s]> Rise está sorrindo...[n][w][e]
+[s]> Você sente que entende Rise[n]ainda mais...[n][w][e]
+
+[msg MSG_024 [[x 0x80 0x80]]]
+[s][vp 1 0 0 362]> Você levou Rise até a casa dela e[n]voltou para casa.[n][w][e]
+
+[msg MSG_KIRI [[x 0x80 0x80]]]
+[s]> A neblina cobriu a região...[n][w][e]
+
+[msg MSG_026 [Rise]]
+[s][bup 5 2 65535 1]Mas nada disso importa agora! Chega[n]de ser a Risette![n][w][e]
+[s]Agora eu tenho pessoas que conhecem[n]a minha verdadeira eu.[n][w][e]
+[s]E posso ir para a escola como uma garota[n]normal... Só isso já me deixa muito feliz.[n][w][e]
+[s]Desta vez, vou mudar para uma Rise[n]de quem todo mundo possa gostar![n][w][e]
+[s]Fique de olho nela, Senpai![n][w][e]

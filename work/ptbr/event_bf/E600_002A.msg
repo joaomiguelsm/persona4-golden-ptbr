@@ -1,0 +1,63 @@
+[msg MSG_000]
+[s]> Em qual pessoa você quer[n]pensar?[n][w][e]
+
+[sel SEL_AITE top]
+[s]Garotos do colégio[e]
+[s]Garotas do colégio[e]
+[s]Pessoas de fora do colégio[e]
+[s]Ninguém[e]
+
+[sel SEL_AITE_SM top]
+[s]Yosuke[e]
+[s]Kanji[e]
+[s]Clube de esportes[e]
+[s]Irmão da Saki[e]
+[s]Ninguém[e]
+
+[sel SEL_AITE_SF1 top]
+[s]Chie[e]
+[s]Yukiko[e]
+[s]Rise[e]
+[s]Outra pessoa[e]
+[s]Ninguém[e]
+
+[sel SEL_AITE_SF2 top]
+[s]Naoto[e]
+[s]Yumi[e]
+[s]Ayane[e]
+[s]Ai[e]
+[s]Outra pessoa[e]
+[s]Ninguém[e]
+
+[sel SEL_AITE_D1 top]
+[s]Nanako[e]
+[s]Dojima[e]
+[s]Sayoko[e]
+[s]Outra pessoa[e]
+[s]Ninguém[e]
+
+[sel SEL_AITE_D2 top]
+[s]Hisano[e]
+[s]Shu[e]
+[s]Eri[e]
+[s]Outra pessoa[e]
+[s]Ninguém[e]
+
+[msg MSG_001]
+[s]> Não há ninguém com quem você possa[n]ficar mais próximo agora...[n][w][e]
+
+[msg MSG_002]
+[s]> ......[n][w][e]
+[s]> A relação entre você e[n][var 7] foi restaurada![n][w][e]
+[s]> A Arcana [var 1] voltou à posição normal.[n][w][e]
+
+[msg MSG_003]
+[s]> ......[n][w][e]
+
+[msg MSG_003003]
+[s]> Você sente que ficou mais próximo[n]de [var 7].[n][w][e]
+
+[msg MSG_004]
+[s]> ......[n][w][e]
+[s]> Nada aconteceu...[n][w][e]
+[s]> Você provavelmente terá que conversar[n]com essa pessoa e resolver o problema[n]cara a cara.[n][w][e]

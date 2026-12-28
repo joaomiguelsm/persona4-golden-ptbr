@@ -1,0 +1,10 @@
+[msg MSG_000]
+[s]> Depois de se perder, você chegou à colina[n]com vista para a cidade...[n][w][e]
+[s]> Mas você sente que já conhece bem[n]o lugar.[n][w][e]
+[s]> Se der mais algumas voltas por aí,[n]vai se familiarizar de vez com a região...[n][w][e]
+
+[msg MSG_KIRI]
+[s]> Depois de se perder, você chegou à colina[n]com vista para a cidade...[n][w][e]
+[s]> A névoa tomou conta da região...[n][w][e]
+[s]> Mas você sente que já conhece bem[n]o lugar.[n][w][e]
+[s]> Se der mais algumas voltas por aí,[n]vai se familiarizar de vez com a região...[n][w][e]

@@ -1,0 +1,63 @@
+[msg MSG_000_000 [Margaret]]
+[s][bup 34 1 0 1]...Alô.[n][w][e]
+[s]Perdoe-me por interromper sua manhã.[n][w][e]
+[s]Ligo para informar que Marie retornou[n]à Velvet Room.[n][w][e]
+
+[msg MSG_000_001 [Margaret]]
+[s][bup 34 1 0 1]Ao entrelaçar seu destino ao dela,[n]creio que deu um passo mais perto da[n]verdade por trás da sua jornada.[n][w][e]
+[s]Essa conclusão é muito interessante[n]para nós também.[n][w][e]
+[s]Se surgir a oportunidade, por favor,[n]visite-nos na Velvet Room novamente.[n][w][e]
+[s]...Agora, se me dá licença.[n][w][e]
+
+[msg MSG_000_002]
+[s]> Margaret desligou.[n][w][e]
+[s]> Melhor arrumar um tempo para visitar[n]a Marie...[n][w][e]
+
+[msg MSG_010_003 [Margaret]]
+[s][bup 34 1 0 1]...Alô.[n][w][e]
+[s]Perdoe-me por interromper sua manhã.[n][w][e]
+[s]Achei melhor informá-lo sobre o meu[n]progresso na busca por Marie.[n][w][e]
+
+[msg MSG_010_004 [Margaret]]
+[s][bup 34 1 0 1]Localizar o paradeiro de Marie provou-se[n]mais difícil do que o esperado.[n][w][e]
+[s]Parece que ela deixou nossa sala com[n]uma vontade incrivelmente forte.[n][w][e]
+[s]...Não. O destino dela está ligado a[n]você. Ela "o deixou", para ser exata.[n][w][e]
+[s]Deve ter tido um motivo muito forte[n]para fazer isso.[n][w][e]
+[s]Por favor, conceda-me mais algum tempo[n]para precisar a localização dela.[n][w][e]
+[s]...Agora, se me dá licença.[n][w][e]
+
+[msg MSG_010_005]
+[s]> Por que será que a Marie foi embora...?[n][w][e]
+[s]> Não há escolha senão esperar até que[n]o paradeiro de Marie seja descoberto...[n][w][e]
+
+[msg MSG_020_006 [Margaret]]
+[s][bup 34 1 0 1]...Alô.[n][w][e]
+[s]Perdoe-me por interromper sua manhã.[n][w][e]
+[s]Achei melhor informá-lo sobre o meu[n]progresso na busca por Marie.[n][w][e]
+
+[msg MSG_020_007 [Margaret]]
+[s][bup 34 1 0 1]Estou me aproximando da localização dela.[n]Por favor, conceda-me mais um pouco[n]de tempo.[n][w][e]
+[s]Ah, e... Lembra-se de que ela havia[n]perdido a memória?[n][w][e]
+[s]Ao que parece, este incidente tem algo[n]a ver com essas memórias perdidas.[n][w][e]
+[s]Ao entrelaçar o destino dela ao seu,[n]ela pode ter descoberto alguma coisa.[n][w][e]
+[s]...Agora, se me dá licença.[n][w][e]
+
+[msg MSG_020_008]
+[s]> Parece que o sumiço da Marie tem a ver[n]com as memórias que ela perdeu...[n][w][e]
+[s]> Não há escolha senão esperar até que[n]o paradeiro de Marie seja descoberto...[n][w][e]
+
+[msg MSG_030_009 [Margaret]]
+[s][bup 34 1 0 1]...Alô.[n][w][e]
+[s]Perdoe-me por interromper sua manhã.[n][w][e]
+[s]Achei melhor informá-lo sobre o meu[n]progresso na busca por Marie.[n][w][e]
+
+[msg MSG_030_010 [Margaret]]
+[s][bup 34 1 0 1]Eu a localizei.[n][w][e]
+[s]Contudo, ela está num plano que não é[n]dos homens... Não será fácil para você[n]pôr os pés naquele lugar.[n][w][e]
+[s]Por favor, conceda-me mais um pouco de[n]tempo para que eu faça os preparativos.[n][w][e]
+[s]Como disse antes, quando eu terminar,[n]irei buscá-lo.[n][w][e]
+[s]...Agora, se me dá licença.[n][w][e]
+
+[msg MSG_030_011]
+[s]> O paradeiro de Marie foi[n]identificado...[n][w][e]
+[s]> Agora resta esperar até que Margaret[n]venha buscá-lo...[n][w][e]

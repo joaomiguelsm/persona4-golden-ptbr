@@ -1,0 +1,10 @@
+[msg MSG_000]
+[s]> Depois de se perder completamente, você[n]chegou à estação...[n][w][e]
+[s]> Mas você sente que está começando a[n]pegar o jeito do lugar.[n][w][e]
+[s]> Você vai precisar andar mais um pouco[n]para conhecer melhor a região...[n][w][e]
+
+[msg MSG_KIRI]
+[s]> Depois de se perder completamente, você[n]chegou à estação...[n][w][e]
+[s]> A névoa cobriu a região...[n][w][e]
+[s]> Mas você sente que está começando a[n]pegar o jeito do lugar.[n][w][e]
+[s]> Você vai precisar andar mais um pouco[n]para conhecer melhor a região...[n][w][e]

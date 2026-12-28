@@ -1,0 +1,16 @@
+[msg MSG_000 [Prof. Kashiwagi]]
+[s][bup 17 2 0 1]Hoje é o último dia das aulas de[n]recuperação. Este verão foi uma grande[n]aventura, não foi mesmo?[n][w][e]
+[s]Toda a energia de vocês jovens realmente me[n]deixa animada.[n][w][e]
+[s]Em termos de biologia... eu diria que os[n]receptores nos meus dendritos receberam um[n]monte de neurotransmissores de dopamina![n][w][e]
+[s]*risinho*[n]Ah, dopamina...[n][w][e]
+
+[msg MSG_001 [[x 0x80 0x80]]]
+[s]> Você assistiu à aula de recuperação e[n]passou um dia quente na sala junto com os[n]alunos do primeiro ano...[n][w][e]
+[s]> É o último dia das aulas de recuperação...[n][w][e]
+
+[msg MSG_002 [Rise]]
+[s]> Rise sussurra para você.[n][hideSpeaker][e]
+[s][bup 5 1 1 1]Ufa... Finalmente acabou.[n][w][e]
+[s][bup 5 3 1 1]Não aguento mais isso![n]Quero ir pra casa![n][w][e]
+[s][bup 5 2 1 1]...Ah, aliás, você lembra que amanhã é o[n]Festival de Verão, né?[n][w][e]
+[s]Encontra a gente no santuário amanhã à noite,[n]tá bom?[n][w][e]

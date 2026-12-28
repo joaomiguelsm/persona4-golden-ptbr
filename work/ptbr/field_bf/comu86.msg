@@ -1,0 +1,120 @@
+[msg MES1 [Female student]]
+[s]*suspiro* Tô cansada de vir pra escola.[n]Não acredito que deixam aquele Tatsumi[n]entrar aqui.[n][w][e]
+[s]Ouvi dizer que ele montou uma gangue e[n]fica intimidando os outros. Como fui[n]cair na mesma sala que ele...?[n][w][e]
+[s]Ele tá rondando o [clr 2]Prédio de Práticas[clr 0][n]agora mesmo. Que medo, né?[n][w][e]
+[s][speaker][x 0x80 0x80][n][f 4 7 0 0 0]> Parece que Kanji anda intimidando[n]as pessoas...[n][w][e]
+[s]> ...Será que os boatos são verdade?[n][w][e]
+
+[msg MES2 [Hanako]]
+[s][bup 47 1 0 1]Q-Quê!?[n][w][e]
+[s]E-Esse é o seu lugar? E-E-E-Eu só me[n]confundi...[n][w][e]
+[s]P-Para de olhar pra mim![n][w][e]
+[s]V-Você não suspeita de mim, né?[n][w][e]
+[s]N-Não fui eu quem colocou aquilo no seu[n]armário de sapatos![n][w][e]
+[s]N-Não fui eu!![n][w][e]
+
+[msg MES3 [Teddie]]
+[s][bup 8 11 0 1]Ah, Sensei![n][w][e]
+[s]Onde tá indo? Veio atrás dos picolés[n]Topsicle também?[n][w][e]
+[s]Bem, chegou tarde. Todos os Topsicles[n]da cidade tão a salvo na minha barriga.[n][w][e]
+[s]......[n][w][e]
+[s][bup 8 13 0 1]Eu devia ter guardado alguns pra você.[n][w][e]
+[s]Já que... você vai embora e tudo mais.[n][w][e]
+[s]Eu vou ficar por aqui mais um pouco.[n]A neblina do outro lado...[n]Ainda não se dissipou.[n][w][e]
+[s]......[n][w][e]
+[s][bup 8 11 0 1]Tô feliz de ter te conhecido.[n][w][e]
+[s]Você e o Yosuke... Nana-chan, Yuki-chan[n]e todo mundo...[n][w][e]
+[s]...Vocês foram a minha vida.[n][w][e]
+[s]Obrigado, Sensei. Eu te amo.[n][w][e]
+
+[msg MES3_1 [[x 0x80 0x80]]]
+[s]> Você sentiu um forte laço com Teddie...[n][w][e]
+
+[msg GOJITUDAN_ALLSUMI]
+[s]> Esta foi sua última despedida daqueles[n]com quem você criou laços verdadeiros...[n][w][e]
+[s]> Você deve voltar pra casa e se[n]preparar para amanhã...[n][w][e]
+
+[msg GOJITUDAN_MADA]
+[s]> Ainda há outros com quem você criou[n]laços verdadeiros...[n][w][e]
+[s]> Você deveria ir se despedir deles...[n][w][e]
+
+[msg GOJITUDAN_ALLSUMI_GUIDE]
+[s]> A despedida ainda é meio triste...[n][w][e]
+[s]> Talvez seja bom passar no [clr 2]lugar onde[n]você curtiu com seus amigos[clr 0] uma última[n]vez...[n][w][e]
+
+[msg MES4 [Teddie]]
+[s][bup 8 13 0 1]Ei, Sensei... A neblina no outro mundo[n]ainda não se dissipou.[n][w][e]
+[s]Que estranho...[n][w][e]
+[s][bup 8 11 0 1]Ah... Desculpa incomodar, Sensei.[n][w][e]
+
+[sel YESNO_SEL top]
+[s]Sim[e]
+[s]Não[e]
+
+[msg MSG_GOJITUDAN_GUIDE_YUKI]
+[s]> Pensando bem, você ainda não se[n]despediu da Yukiko...[n][w][e]
+[s]> Talvez deva ir à Pousada Amagi...[n][w][e]
+[s]> Dá pra ir à [clr 2]Pousada Amagi[n]pelo ponto de ônibus do Centro Comercial[clr 0]...[n][w][e]
+
+[msg MSG_GOJITUDAN_GUIDE_ENGE]
+[s]> Pensando bem, você ainda não se[n]despediu da Yumi...[n][w][e]
+[s]> Você deveria visitar o clube de teatro...[n][w][e]
+[s]> [clr 2]O clube de teatro fica na sala de[n]reunião no 1o andar do Prédio de Práticas[clr 0]...[n][w][e]
+
+[msg MSG_GOJITUDAN_GUIDE_SUIS]
+[s]> Pensando bem, você ainda não se[n]despediu da Ayane...[n][w][e]
+[s]> Você deveria visitar a sala da banda...[n][w][e]
+[s]> [clr 2]A banda se reúne na sala de música[n]no 1o andar do Prédio de Práticas[clr 0]...[n][w][e]
+
+[msg MSG_GOJITUDAN_GUIDE_BASK]
+[s]> Pensando bem, você ainda não se[n]despediu do Kou e do Daisuke...[n][w][e]
+[s]> Você se lembra de quando ia ao Aiya[n]com eles...[n][w][e]
+[s]> Você deveria visitar o [clr 2]Aiya no[n]Centro Comercial[clr 0]...[n][w][e]
+
+[msg MSG_GOJITUDAN_GUIDE_SOCC]
+[s]> Pensando bem, você ainda não se[n]despediu do Daisuke e do Kou...[n][w][e]
+[s]> Você se lembra de quando ia ao Aiya[n]com eles...[n][w][e]
+[s]> Você deveria visitar o [clr 2]Aiya no[n]Centro Comercial[clr 0]...[n][w][e]
+
+[msg MSG_GOJITUDAN_GUIDE_KITU]
+[s]> Pensando bem, o que aconteceu com a[n]raposa...?[n][w][e]
+[s]> Você deveria chamar a raposa no[n][clr 2]prédio principal do santuário[clr 0]...[n][w][e]
+
+[msg MSG_GOJITUDAN_GUIDE_NAOT]
+[s]> Pensando bem, você ainda não se[n]despediu do Naoto...[n][w][e]
+[s]> Naoto sempre ficava no [clr 2]corredor do[n]1o andar do Prédio das Salas da escola[clr 0]...[n][w][e]
+
+[msg MSG_GOJITUDAN_GUIDE_ROUH]
+[s]> Pensando bem, o que aconteceu com a[n]Hisano...?[n][w][e]
+[s]> Você deveria visitar o lugar onde[n]passou tempo com ela...[n][w][e]
+[s]> Hisano sempre ficava na [clr 2]Margem do[n]Rio Samegawa[clr 0]...[n][w][e]
+
+[msg MSG_GOJITUDAN_GUIDE_HAHA]
+[s]> Pensando bem, você ainda não se[n]despediu da Eri...[n][w][e]
+[s]> Você deveria visitar a colina onde[n]a conheceu...[n][w][e]
+[s]> Dá pra ir à [clr 2]colina pelo ponto de[n]ônibus do Centro Comercial[clr 0]...[n][w][e]
+
+[msg MSG_GOJITUDAN_GUIDE_NURS]
+[s]> Pensando bem, o que aconteceu com a[n]Sayoko...?[n][w][e]
+[s]> Você deveria visitar o lugar onde[n]passou tempo com ela...[n][w][e]
+[s]> Dá pra ir ao [clr 2]Hospital Municipal de[n]Inaba pelo ponto de ônibus do Centro[n]Comercial[clr 0]...[n][w][e]
+
+[msg MSG_GOJITUDAN_GUIDE_YOUS]
+[s]> Pensando bem, você ainda não se[n]despediu do Yosuke e do Teddie...[n][w][e]
+[s]> Você deveria ir à [clr 2]praça de alimentação[n]da Junes[clr 0]...[n][w][e]
+
+[msg MSG_GOJITUDAN_GUIDE_DOUJ]
+[s]> Você deveria se despedir do Dojima...[n][w][e]
+[s]> Você deveria ir à [clr 2]residência Dojima[clr 0]...[n][w][e]
+
+[msg MSG_GOJITUDAN_GUIDE_NANA]
+[s]> Você deveria dar um oi pra Nanako...[n][w][e]
+[s]> Você deveria ir à [clr 2]residência Dojima[clr 0]...[n][w][e]
+
+[msg MSG_GOJITUDAN_GUIDE_DOUJ_2]
+[s]> Você deveria se despedir do Dojima[n]e da Nanako...[n][w][e]
+[s]> Você deveria ir à [clr 2]residência Dojima[clr 0]...[n][w][e]
+
+[msg MSG_GOJITUDAN_GUIDE_AI]
+[s]> Pensando bem, você ainda não se[n]despediu da Ai...[n][w][e]
+[s]> Ai sempre ficava no [clr 2]corredor do[n]1o andar do Prédio das Salas da escola[clr 0]...[n][w][e]

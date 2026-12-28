@@ -1,0 +1,2 @@
+[msg MSG_000]
+[s]A vida é a verdade, e nunca um sonho...[n]Todas as almas sabem disso ao nascer...[n]A verdade é algo que se escolhe e se[n]agarra... Algo descoberto com a própria[n]visão e vontade.[n]Só ao alcançá-la o buscador se torna a[n]própria verdade, um elo que conecta o[n]passado e o futuro.[n]Mas agora, o destino de nosso convidado[n]foi cortado, e a verdade definha na[n]floresta oca, tomada pela névoa...[n][w][e]

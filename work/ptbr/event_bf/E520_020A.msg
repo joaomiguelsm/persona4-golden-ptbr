@@ -1,0 +1,5 @@
+[msg COMMU_RANK2]
+[s]Seu Rank Social aumenta conforme você passa[n]tempo com a pessoa com quem criou um[n]Vínculo Social.[n][w][e]
+[s]O bônus de EXP ganho ao fundir Personas[n]aumenta conforme o Rank Social daquela[n]Arcana sobe.[n][w][e]
+[s]Além disso, cultivar Vínculos Sociais pode[n]levar a descobrir novos Vínculos Sociais.[n][w][e]
+[s]Encontre o máximo de Vínculos Sociais possível[n]e aumente seus Ranks Sociais para[n]fortalecer suas Personas![n][w][e]

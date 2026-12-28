@@ -1,0 +1,12 @@
+[msg MSG_000]
+[s][vp 1 0 0 0]> Enquanto isso...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]> No quarto da Nanako no hospital...[n][vAuto 65535][w][e]
+
+[msg MSG_001 [Teddie]]
+[s][bup 8 13 0 1][vp 1 0 0 1]Eu...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 2]Eu tava sempre cuidando da Nana-chan...[n]E mesmo assim não consegui salvar ela...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 3]Aconteceu no meu mundo...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 4]Mesmo eu sendo o único Teddie naquele[n]lugar... Eu...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 5]Ainda não consegui fazer nada...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 6]Eu...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 7]......[n][vAuto 65535][w][e]

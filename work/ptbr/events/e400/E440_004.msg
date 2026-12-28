@@ -1,0 +1,52 @@
+[msg MSG_000 [Margaret]]
+[s][bup 34 1 0 1][vp 1 0 0 1]Enquanto lutávamos... lembrei do "conto[n]de fadas" que aquela garota me contou.[n][vAuto 65535][w][e]
+
+[msg MSG_001 [Margaret]]
+[s][bup 34 1 0 1][vp 1 0 0 31]Antes de partir... ela me disse isto.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 32]Uma alma adormece nos confins do mundo --[n]a de um jovem que se entregou para se[n]tornar um selo...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 4]Essa alma se arrisca para impedir que[n]a humanidade, sem alegria de viver,[n]invoque a destruição definitiva...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 5]Ela me disse que iria salvá-lo desse[n]destino.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 6]Para falar a verdade, achei que fosse[n]alguma bobagem. Mas não... ela falava[n]sério.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 7]Disse que, se não conseguisse sozinha,[n]uniria seus poderes aos de quem criou[n]laços com essa alma por um milagre.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 8]Talvez tudo o que disse fosse verdade...[n]E esse tenha sido o motivo de deixar a[n]Velvet Room...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 9]Ela deve ter percebido o que agora eu[n]compreendo...[n][vAuto 65535][w][e]
+
+[msg MSG_002 [Margaret]]
+[s][bup 34 1 0 1][vp 1 0 0 10]Você, um humano, venceu a mim, que[n]rejo sobre o poder...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 11]Você me mostrou o potencial de alguém.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 12]Quem busca a si mesmo... não é "ninguém"[n]enquanto a busca continua.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 13]Não é vazio, mas potencial sem limites...[n]Significa que quem busca pode escolher[n]ser qualquer coisa que desejar.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 33]Foi por isso que ela fez uma escolha.[n][vAuto 65535][w][e]
+
+[msg MSG_003 [Margaret]]
+[s][bup 34 1 0 1][vp 1 0 0 15]Planejei trazê-la de volta à força...[n]Mas não vou mais interferir com ela.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 16]O desejo dela parece imenso demais...[n]Mas, felizmente, as correntes do tempo[n]são frouxas para nós.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 17]Mesmo que uma era não baste e leve eras[n]sem fim... ela cumprirá sua missão.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 34]Esse rapaz de quem ela gostou tanto...[n]*risada* Tenho certa curiosidade sobre[n]que tipo de humano ele deve ser.[n][vAuto 65535][w][e]
+
+[msg MSG_004 [Margaret]]
+[s][bup 34 1 0 1][vp 1 0 0 19]Sua vitória foi mesmo impressionante.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 20]E devo agradecer a você,[n][fName].[n][vAuto 65535][w][e]
+[s][vp 1 0 0 21]De todos os humanos que conheci até[n]hoje, você foi quem mais abalou a[n]minha alma.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 22]Isto é prova da minha reverência...[n]Por favor, aceite.[n][vAuto 65535][w][e]
+
+[msg MSG_005]
+[s][vp 1 0 0 0]> Obteve [item 3 1 1048]![n][vAuto 65535][w][e]
+
+[msg MSG_006 [Margaret]]
+[s][bup 34 1 0 1][vp 1 0 0 23]Com tanto poder e vontade, você pode[n]superar qualquer obstáculo...[n][vAuto 65535][w][e]
+[s][vp 1 0 0 24]Se algum dia esbarrar em seus limites e[n]achar que não os supera, estará[n]mentindo para si mesmo.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 25]Basta lembrar da vitória de hoje.[n][vAuto 65535][w][e]
+
+[msg MSG_007 [Margaret]]
+[s][bup 34 2 0 1][vp 1 0 0 26]Não há motivo para se preocupar.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 27]Mesmo que você perca tudo...[n]Sua alma não ficará isolada.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 35]E se isso acontecer... assim como ela[n]fez por aquele rapaz, eu farei por você.[n][vAuto 65535][w][e]
+
+[msg MSG_008]
+[s][vp 1 0 0 0][x 0x80 0x9E]心の内に力がみなぎる…[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0][x 0x80 0x9E]ペルソナ“○○[x 0x80 0x82]の合体が[n][x 0x80 0x80]可能になった…[x 0x80 0x81][n][vAuto 65535][w][e]
+
+[msg MSG_009 [Margaret]]
+[s][bup 34 1 0 1][vp 1 0 0 29]Pois bem... voltarei à Velvet Room e[n]retomarei meus deveres originais.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 30]Até o nosso próximo encontro.[n][vAuto 65535][w][e]

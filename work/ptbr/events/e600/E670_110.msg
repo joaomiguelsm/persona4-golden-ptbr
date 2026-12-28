@@ -1,0 +1,18 @@
+[msg MSG_000 [[x 0x80 0x80]]]
+[s]> Seu quarto...[n][w][e]
+[s]> Você convidou Ai para vir aqui...[n][w][e]
+
+[msg MSG_001 [Ai]]
+[s][bup 28 3 65535 1]...Seria bem mais prático vir aqui se você[n]morasse um pouco mais perto, sabia?[n][w][e]
+[s]Por que não se muda?[n][w][e]
+[s]......[n][w][e]
+[s][bup 28 6 65535 1]Q-Quê...? Ei, não entende errado![n][w][e]
+[s]E-Eu venho aqui a hora que eu quiser![n][w][e]
+[s][bup 28 5 65535 1]......[n][w][e]
+[s]Então, hum... O que cê quer fazer?[n][w][e]
+
+[msg MSG_002]
+[s]> Você passou um tempo com Ai.[n][w][e]
+[s]> Você sente que o laço forte que criou[n]com Ai é algo insubstituível...[n][w][e]
+[s]> ......[n][w][e]
+[s]> Ficou escuro, então você acompanhou Ai[n]até a casa dela...[n][w][e]

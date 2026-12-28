@@ -1,0 +1,370 @@
+[msg MSG_NPC_GET_ALL_HINT_SIN_4]
+[s]> It seems that Naoto had a fervid[n][clr 2]obsession[clr 0] with the investigation.[n][w][e]
+[s]> But it seems that his obsession was[n]not well received, and the police[n][clr 2]treated him like a child[clr 0].[n][w][e]
+[s]> You think you understand Naoto a bit[n][w][e]
+[s]> You should report to Rise.[n][w][e]
+
+[msg MSG_NPC_GET_ALL_HINT2]
+[s]> You have collected enough information[n]on Naoto.[n][w][e]
+[s]> You should report to Rise.[n][w][e]
+
+[msg MSG_NPC_21_01 [Young man]]
+[s]Ah, good afternoon. It's another really[n]foggy day out, huh?[n][w][e]
+[s]Hm? Why aren't I worried about it?[n][w][e]
+[s]Well, what would worrying accomplish?[n]Nothing I can do about it anyway, right?[n]Haha...[n][w][e]
+
+[msg MSG_NPC_22_01 [Young man]]
+[s]This fog is poisonous! It's true! That's[n]what everyone's been saying![n][w][e]
+[s]Why don't you believe me? What, you want[n]evidence!? There IS no evidence![n][w][e]
+[s]But that's what everyone's saying![n][w][e]
+
+[msg MSG_NPC_23_01 [Woman]]
+[s]Since all I hear from everyone is[n]"poison," "poison," I've gotten kinda[n]freaked out too...[n][w][e]
+[s]I wonder where I can buy a gas mask...?[n]I need to get one... Everyone else has[n]one already...[n][w][e]
+
+[msg MSG_NPC_24_01 [Female student]]
+[s]Eh? The incident last spring? I don't[n]remember anything from that long ago![n][w][e]
+[s]I'm gonna be studying for college[n]entrance exams next year, so I've got no[n]room for useless information like that.[n][w][e]
+[s]> It seems that gossip about the[n]incident is fading away...[n][hideSpeaker][e]
+
+[msg MSG_NPC_24_02]
+[s]> You've asked everything you could...[n][w][e]
+[s]> You should ask everyone else what they[n]managed to find out.[n][w][e]
+
+[msg MSG_NPC_24_03]
+[s]> Maybe you should ask someone else...[n][w][e]
+
+[msg MSG_NPC_25_01 [Businessman]]
+[s]Hey! Listen to this! Risette came and[n]spoke to me![n][w][e]
+[s]This is a once-in-a-lifetime thing![n]I asked her for her autograph, and what[n]type of guys she's into.[n][w][e]
+[s]...Huh? Murder case? The one they were[n]showing on TV a while back?[n][w][e]
+[s]> It seems people already think the[n]incidents are over.[n][hideSpeaker][e]
+
+[msg MSG_NPC_25_02]
+[s]> You've asked everything you could...[n][w][e]
+[s]> You should find everyone and see what[n]they've managed to find out.[n][w][e]
+
+[msg MSG_NPC_25_03]
+[s]> Maybe you should ask someone else...[n][w][e]
+
+[msg MSG_NPC_25_12_5_01 [Businessman]]
+[s]Hey! Listen to this! Risette came and[n]spoke to me![n][w][e]
+[s]This is a once-in-a-lifetime thing![n]I asked her for her autograph, and what[n]type of guys she's into.[n][w][e]
+[s]Anyway, what do you want? I'm sure you[n]can see how busy I am.[n][w][e]
+
+[msg MSG_NPC_25_12_5_02 [Businessman]]
+[s]Didn't they capture the suspect and put a lid[n]on that case?[n][w][e]
+[s]Are you done asking questions? Good, now[n]go away.[n][w][e]
+[s]I'm very busy talking to Risette right now.[n][w][e]
+
+[msg MSG_NPC_25_12_5_03 [Businessman]]
+[s]Hmm? No, I don't think I've seen any[n]suspicious people.[n][w][e]
+[s]Except for you, who's interrupting my[n]conversation with Risette![n][w][e]
+
+[msg MSG_NPC_25_12_5_04 [Businessman]]
+[s]Ah, I see.[n][w][e]
+
+[msg SPRING_OVER]
+[s]> It doesn't look like you'll find any[n]more information on the incidents last[n]spring...[n][w][e]
+
+[msg STRANGER_OVER]
+[s]> It doesn't look like you'll find any[n]more information on a suspicious person.[n][w][e]
+
+[msg ALL_OVER]
+[s]> You have gathered as much information[n]as you could. You should report back to[n]the group.[n][w][e]
+
+[msg MSG_NPC_FOX_8_01 [Female student]]
+[s]I wonder if there're any jobs I can[n]do... I want one that'll pay like,[n]10,000 yen a day.[n][w][e]
+[s]I'm trying to get my brother into the[n]hospital...![n][w][e]
+[s]> It seems she's in need of money...[n][hideSpeaker][e]
+[s]> Maybe you could cheer her up by giving[n]her some...[n][hideSpeaker][e]
+
+[msg MSG_NPC_FOX_8_02 [[x 0x80 0x80]]]
+[s]> Will you give her 10,000 yen for her[n]brother's hospital fees?[n][hideSpeaker][e]
+
+[sel test_selFOX_8_02 top]
+[s]Give her the money[e]
+[s]Don't give her the money[e]
+
+[msg MSG_NPC_FOX_8_02_001 [Female student]]
+[s]Really!? I-Is this really okay with[n]you!?[n][w][e]
+[s]I'm sorry, but... no! I can't take[n]this...[n][w][e]
+[s]It's my own fault. My wallet had all the[n]money we'd need for his hospitalization,[n]and I dropped it in the river.[n][w][e]
+[s]If I could just find that wallet...[n]In fact, I'm going to look for it again.[n]If you'll excuse me.[n][w][e]
+[s]> She refused your offer.[n][hideSpeaker][e]
+[s]> It seems she dropped her wallet in the[n]river and wants to look for it.[n][hideSpeaker][e]
+
+[msg MSG_NPC_FOX_8_002 [[x 0x80 0x80]]]
+[s]> Give her the wallet you picked up?[n][w][e]
+
+[sel test_selFOX_8_002 top]
+[s]Return it to her[e]
+[s]Keep it[e]
+
+[msg MSG_NPC_FOX_8_02_0011 [Female student]]
+[s]It's my own fault. My wallet had all the[n]money we'd need for his hospitalization,[n]and I dropped it in the river.[n][w][e]
+[s]If I could just find that wallet...[n]In fact, I'm going to look for it again.[n]If you'll excuse me.[n][w][e]
+[s]> It seems she dropped her wallet in the[n]river and wants to look for it.[n][hideSpeaker][e]
+
+[msg MSG_NPC_FOX_8_02_002 [Female student]]
+[s]Huh!? My wallet!?[n][w][e]
+[s]I can't believe it! You went to look[n]for it![n][w][e]
+[s]Oh... but this isn't my wallet...[n]And it's empty.[n][w][e]
+[s]Mine was more square...[n][w][e]
+[s]I'm hoping it ended up around here[n]somewhere...[n][w][e]
+[s]You brought this all the way out to me,[n]I'm sorry...[n][w][e]
+[s]> She looks apologetic.[n][hideSpeaker][e]
+[s]> It seems her wallet may be around[n]here...[n][hideSpeaker][e]
+
+[msg MSG_NPC_FOX_8_02_0021 [Female student]]
+[s]My wallet is more square...[n][w][e]
+[s]I'm hoping it ended up around here[n]somewhere...[n][w][e]
+[s]You brought this all the way out to me,[n]I'm sorry...[n][w][e]
+[s]> She looks apologetic.[n][hideSpeaker][e]
+[s]> It seems her wallet may be around[n]here...[n][hideSpeaker][e]
+
+[msg MSG_NPC_FOX_8_02_0 [Female student]]
+[s]Huh?! My wallet![n][w][e]
+[s]This time it's definitely mine! And[n]everything's still inside![n][w][e]
+[s]Now I can take my brother to the[n]hospital![n][w][e]
+[s]I'll never let something like this[n]happen again. Thank you so very much![n][w][e]
+[s]>She seems touched...[n][hideSpeaker][e]
+[s]> You accomplished the request written[n]on the ema![n][hideSpeaker][e]
+[s]> You should report back to the fox...[n][hideSpeaker][e]
+
+[msg MSG_NPC_FOX_8_03 [Female student]]
+[s]Now I can take my brother to the[n]hospital.[n][w][e]
+[s]I'll never let something like this[n]happen again. Thank you so very much![n][w][e]
+
+[msg MSG_NPC_FOX_9_01 [grandmother]]
+[s]My grandchild's birthday is coming up.[n][w][e]
+[s]I want to find a gift, but I can't seem[n]to find anything...[n][w][e]
+[s]I wonder what I should get...[n][w][e]
+[s]> The old woman seems lost in thought.[n][hideSpeaker][e]
+[s]...What would you recommend? Something[n]big? Something small? What would be[n]best?[n][w][e]
+
+[sel test_selFOX_9_021 bottom]
+[s]"A big one."[e]
+[s]"A small one."[e]
+
+[msg MSG_NPC_FOX_9_002 [grandmother]]
+[s]Something big...[n][w][e]
+[s]Hm... I don't know about that. I wonder[n]if I could even carry it.[n][w][e]
+[s]I can't think of anything good...[n][w][e]
+[s]> The old woman seems lost in thought.[n][hideSpeaker][e]
+
+[msg MSG_NPC_FOX_9_003 [grandmother]]
+[s]Something small...[n][w][e]
+[s]Yeah, something easy to carry would be[n]good.[n][w][e]
+[s]Okay, well, do you think I should get[n]something for fun, or something more[n]practical, like for studying?[n][w][e]
+
+[sel test_selFOX_9_022 4]
+[s]"Something fun."[e]
+[s]"Something to study with."[e]
+
+[msg MSG_NPC_FOX_9_005 [grandmother]]
+[s]Studying, hmm...[n][w][e]
+[s]Well, he's using the dictionary I gave[n]him as stand to make noodles on...[n][w][e]
+[s]No, something to study with just won't[n]cut the mustard.[n][w][e]
+[s]I need to think of something...[n][w][e]
+[s]> The old woman seems lost in thought.[n][hideSpeaker][e]
+
+[msg MSG_NPC_FOX_9_006 [grandmother]]
+[s]Yes, I suppose you're right. I was[n]thinking that would be best, too.[n][w][e]
+[s]...Well, I don't  do this often, but[n]there's this old toy I think he'd like[n]for its nostalgia...[n][w][e]
+[s]It's a [item 3 1 810].[n][w][e]
+[s]But these days, it's not so easy to find[n]a [item 3 1 810]. What should I do?[n][w][e]
+[s]>The old woman seems to want a[n][item 3 1 810].[n][hideSpeaker][e]
+[s]> Give her a [item 3 1 810]?[n][hideSpeaker][e]
+
+[msg MSG_NPC_FOX_9_007 [grandmother]]
+[s]Yes, I suppose you're right. I was[n]thinking that would be best, too.[n][w][e]
+[s]...Well, I don't  do this often, but[n]there's this old toy I think he'd like[n]for its nostalgia...[n][w][e]
+[s]It's a [item 3 1 810].[n][w][e]
+[s]But these days, it's not so easy to find[n]a [item 3 1 810]. What should I do?[n][w][e]
+[s]> The old woman seems to want a[n][item 3 1 810].[n][hideSpeaker][e]
+[s]> You don't seem to be carrying one.[n][hideSpeaker][e]
+
+[msg MSG_NPC_FOX_9_0072 [[x 0x80 0x80]]]
+[s]> The old woman seems to want a[n][item 3 1 810].[n][w][e]
+[s]> You don't seem to be carrying one.[n][w][e]
+
+[msg MSG_NPC_FOX_9_008 [grandmother]]
+[s]Where do you think I could find a[n][item 3 1 810]? If I gave one to my[n]grandson, I'm sure he'd be happy.[n][w][e]
+[s]> The old woman seems to want a[n][item 3 1 810].[n][hideSpeaker][e]
+[s]> Give her a [item 3 1 810]?[n][hideSpeaker][e]
+
+[sel test_selFOX_9_02 top]
+[s]Give it to her[e]
+[s]Don't give it to her[e]
+
+[msg MSG_NPC_FOX_9_02_0 [grandmother]]
+[s]Oh, goodness, children these days can[n]be so kind! Thank you![n][w][e]
+[s]...Now to wrap it and send it to my[n]grandson.[n][w][e]
+[s]Umm... I'm sorry to ask you to do this[n]right after doing me a favor, but... can[n]you take this to the post office for me?[n][w][e]
+[s]At my age, getting all the way to the[n]post office can be difficult...[n][w][e]
+[s]> It wouldn't seem right to refuse...[n][w][e]
+[s]> You received the small package to[n]deliver.[n][hideSpeaker][e]
+[s]Alright, I'll leave it to you. Thank[n]you...[n][w][e]
+[s]> Received [item 3 1 1232]. You[n]should take it the post office.[n][hideSpeaker][e]
+
+[msg MSG_NPC_FOX_9_02_1 [grandmother]]
+[s]Ah, you're right to hold onto it...[n][w][e]
+[s]You should treasure something like that.[n][w][e]
+
+[msg MSG_NPC_FOX_9_0001 [grandmother]]
+[s]I'll count on you to deliver the package[n]for me. Thank you...[n][w][e]
+[s]> Received [item 3 1 1232]. You[n]should take it the post office.[n][hideSpeaker][e]
+
+[msg MSG_NPC_FOX_9_0002 [grandmother]]
+[s]> You gave her the [item 3 1 1232].[n][hideSpeaker][e]
+[s]Ah, you sent my package out for me,[n]didn't you? ...You've saved me.[n][w][e]
+[s]Thank you very much![n][w][e]
+[s]> You accomplished the request written[n]on the ema![n][hideSpeaker][e]
+[s]> You should report back to the fox...[n][hideSpeaker][e]
+
+[msg MSG_NPC_FOX_9_03 [grandmother]]
+[s]Thank you for before![n][w][e]
+[s]Now I need to pay my respects to the[n]shrine. ...I made a request on an ema.[n][w][e]
+
+[msg MSG_NPC_YOUSUKE_01 [Yosuke]]
+[s][bup 2 1 65535 1]Hey... How's it going on your end?[n][w][e]
+[s][bup 2 4 65535 1]...Well, I asked around the shopping[n]district, but everyone's givin' me the[n]cold shoulder...[n][w][e]
+[s][bup 2 3 65535 1]Gah! I'm getting frustrated![n]Where can I find this hint!?[n][w][e]
+
+[msg MSG_NPC_YOUSUKE_01_HINT [Yosuke]]
+[s][bup 2 1 65535 1]The one who was with him before, huh...?[n]Oh, I get it![n][w][e]
+[s][bup 2 2 65535 1]Right, let's split up and look around![n][w][e]
+
+[msg MSG_NPC_YOUSUKE_02 [Yosuke]]
+[s][bup 2 5 65535 1][fName], you're really good at this[n]information-gathering thing, aren't you?[n][w][e]
+[s]At this rate, we're going to have to[n]start asking questions somewhere else.[n][w][e]
+[s][bup 2 2 65535 1]Right! Let's go find some more detailed[n]info![n][w][e]
+
+[msg MSG_NPC_YOUSUKE_02_HINT [Yosuke]]
+[s][bup 2 4 65535 1]Paparazzi, huh...? They go with idols[n]like ice cream and chocolate sauce![n][w][e]
+[s][bup 2 2 65535 1]Right! I'm gonna go see what they have[n]to say![n][w][e]
+
+[msg MSG_NPC_YOUSUKE_02_HINT2 [Yosuke]]
+[s][bup 2 2 65535 1]Hmm... So, the woman at the tofu store[n]might know more than a hardcore fan,[n]huh?[n][w][e]
+[s]Well, we came to get information...[n]We'll just do that while we're taking[n]care of other stuff...[n][w][e]
+[s][bup 2 4 65535 1]Ah, no... The only thing we don't know[n]is what she would worry about, huh?[n][w][e]
+[s][bup 2 1 65535 1]Well, for the time being, all we can[n]do is track down that paparazzo.[n][w][e]
+
+[msg MSG_NPC_YOUSUKE_03 [Yosuke]]
+[s][bup 2 1 65535 1]Hey, have you seen Kanji?[n][w][e]
+[s]It looks like he went off somewhere[n]while I went to the bathroom.[n][w][e]
+[s][bup 2 4 65535 1]...Geez, thinking about him off by[n]himself is making me worry.[n][w][e]
+
+[msg MSG_NPC_YOUSUKE_05 [Yosuke]]
+[s][bup 2 4 65535 1]Naoto's really popular with the girls[n]at school. What a waste of popularity![n][w][e]
+[s]But why do you think he's gotta be that[n]unfriendly to everyone?[n][w][e]
+[s]It's like he's acting all grown-up...[n]Doesn't that bother you?[n][w][e]
+[s][bup 2 2 65535 1]Well... I guess I should get back to[n]the investigating.[n][w][e]
+
+[msg MSG_NPC_YOUSUKE_NAOTO1 [Yosuke]]
+[s][bup 2 4 65535 1]Would you try and do everything on your[n]own, just because you're not satisfied?[n]Geez...[n][w][e]
+[s][bup 2 3 65535 1]Let's ask another police officer and see[n]what he has to say.[n][w][e]
+
+[msg MSG_NPC_YOUSUKE_NAOTO2 [Yosuke]]
+[s][bup 2 4 65535 1]They were treating him like a kid,[n]weren't they? He is kinda shrimpy,[n]though...[n][w][e]
+[s]...Maybe he just wanted a little more[n]respect, y'know?[n][w][e]
+[s][bup 2 1 65535 1]The police should still be around here.[n]I'll ask them.[n][w][e]
+
+[msg MSG_NPC_YOUSUKE_GO_JUNES [Yosuke]]
+[s][bup 2 2 65535 1]We've talked to the police and made[n]some headway into our investigation![n][w][e]
+[s]Let's go tell Rise![n][w][e]
+
+[msg MSG_NPC_CHIE_01 [Chie]]
+[s][bup 3 1 65535 1]Ah! [fName]-kun.[n][w][e]
+[s][bup 3 2 65535 1]I came to dig up some info! We're going[n]around looking for information, right?[n][w][e]
+[s]So, we're looking for a cameraman?[n]Okay, I'll try to find one.[n][w][e]
+
+[msg MSG_NPC_CHIE_02_0 [Chie]]
+[s][bup 3 7 65535 1]...Arrrrgh, it's so hot.[n]Doing this every day is gonna be rough.[n][w][e]
+[s]If I get too caught up in this I might[n]be in trouble. I gotta remember to keep[n]hydrated![n][w][e]
+[s][bup 3 3 65535 1]We only need a litte more information[n]until we find our culprit. Let's keep[n]our spirits high and give it our all.[n][w][e]
+
+[msg MSG_NPC_CHIE_02_1 [Chie]]
+[s][bup 3 4 65535 1]The things on the covers of magazines are[n]really uninformative, huh...?[n][w][e]
+[s]There isn't any useful information.[n]What are we gonna do...[n][w][e]
+[s][bup 3 1 65535 1]...Hey, um... Just a thought, but...[n]Normal people usually don't know that[n]much about criminals, right?[n][w][e]
+[s]Maybe we should be asking the police[n]instead?[n][w][e]
+
+[msg MSG_NPC_CHIE_02 [Chie]]
+[s][bup 3 4 65535 1]I'm ashamed of myself... I couldn't resist[n]the temptation of a beef bowl.[n][w][e]
+[s][bup 3 5 65535 1]O-Of course I'm perfectly capable of[n]gathering intel while I'm eating![n][w][e]
+[s][bup 3 7 65535 1]Mmm... But it seems like most people[n]really don't know anything about the[n]incident.[n][w][e]
+[s]How about... the police?[n][w][e]
+
+[msg MSG_NPC_CHIE_03 [Chie]]
+[s][bup 3 5 65535 1]What's up? Did you figure something out?[n][w][e]
+[s][bup 3 2 65535 1]...A yearbook photo?[n]Oh... Then we could find him![n][w][e]
+[s]I'll call my friends at school and ask[n]if they have any ideas![n][w][e]
+
+[msg MSG_NPC_CHIE_04 [Chie]]
+[s][bup 3 7 65535 1]Wow... Stakeout investigations are bad[n]for your stomach, you know.[n][w][e]
+[s][bup 3 1 65535 1]...Huh? Of couse I did a stakeout![n]I staked out the TV.[n][w][e]
+[s]I mean, Aiya-san always has the news[n]programs on their TV, so I was watching[n]in case anything came on...[n][w][e]
+[s][bup 3 4 65535 1]But I saw nothing worthy of note.[n]...Sorry.[n][w][e]
+
+[msg MSG_NPC_CHIE_NAOTO1 [Chie]]
+[s][bup 3 4 65535 1]Well, it's true that Naoto was trying[n]really hard... But to gather materials[n]on his own, late into the night...[n][w][e]
+[s][bup 3 3 65535 1]I think there are other police officers[n]around. Let's go ask about him![n][w][e]
+
+[msg MSG_NPC_CHIE_NAOTO2 [Chie]]
+[s][bup 3 7 65535 1]Naoto-kun is just a child... I mean,[n]that's pretty obvious when you think[n]about it, but...[n][w][e]
+[s]Maybe he really hated that he was still[n]a kid. And that's why he was arguing[n]with those policemen...[n][w][e]
+[s][bup 3 1 65535 1]I think there are still some police[n]officers around. I'll go ask them about[n]it![n][w][e]
+
+[msg MSG_NPC_CHIE_GO_JUNES [Chie]]
+[s][bup 3 2 65535 1]I feel good about the info we have![n][w][e]
+[s]Let's go back to Rise![n][w][e]
+
+[msg MSG_NPC_CHIE_05 [Chie]]
+[s][bup 3 4 65535 1]Even if someone's been killed...[n]everyone just forgets it so easily.[n][w][e]
+[s]But rumors they hear from friends and[n]TV get remembered for a long time...[n]Why is that?[n][w][e]
+[s]It's been a while since the first two[n]incidents... Do you think we'll find[n]anyone who still remembers them?[n][w][e]
+
+[msg MSG_NPC_KANJI_01 [Kanji]]
+[s][bup 6 1 65535 1]Ah...good work. I was just gathering[n]some info in front of the Chinese[n]resturant and...[n][w][e]
+[s][bup 6 3 65535 1]I... I'm not hungry. Not that hungry[n]at all. I was eavesdropping on people[n]who were coming in and out.[n][w][e]
+[s][bup 6 1 65535 1]I was watching the tofu shop from here,[n]and there's this reporter who goes in[n]there every day.[n][w][e]
+[s]Yeah, it might be best if I ask him[n]about that stuff, huh?[n][w][e]
+
+[msg MSG_NPC_KANJI_02 [Kanji]]
+[s][bup 6 2 65535 1]Good work, Senpai![n][w][e]
+[s]Yosuke-senpai is asking around over by[n]Junes.[n][w][e]
+[s]Is it okay if I go over there and[n]help him?[n][w][e]
+[s][bup 6 5 65535 1]What... What!? Did you think I was[n]just going there because of the air[n]conditioning?[n][w][e]
+[s][bup 6 3 65535 1]That might be what it looks like...[n]But that's not what's going on![n][w][e]
+
+[msg MSG_NPC_KANJI_02_HINT [Kanji]]
+[s][bup 6 2 65535 1]Ah, Senpai. I thought I would head over[n]towards Junes...[n][w][e]
+[s][bup 6 5 65535 1]Heh, what!? You mean we already found out[n]where that guy used to work...!?[n][w][e]
+[s][bup 6 4 65535 1]Dammit, it's so hot out here...[n]Uh, no, it's nothing...[n][w][e]
+
+[msg MSG_NPC_KANJI_02_HINT2 [Kanji]]
+[s][bup 6 3 65535 1]Did you get the photo?[n]All right! That's an amazing clue,[n]isn't it!?[n][w][e]
+[s]Let's go take this over to Rise[n]right now![n][w][e]
+
+[msg MSG_NPC_KANJI_03 [Kanji]]
+[s][bup 6 4 65535 1]He was arguing with the police...?[n]I can't imagine him being upset about[n]anything at all.[n][w][e]
+[s]Man... Why's he trying to do this[n]all on his own...?[n][w][e]
+[s][bup 6 1 65535 1]Isn't there anyone who knows a little bit[n]more about him? Like a cop, maybe?[n][w][e]
+
+[msg MSG_NPC_KANJI_03_DAKAI [Kanji]]
+[s][bup 6 4 65535 1]Those police bozos won't even talk to us...[n][w][e]
+[s]If it's come to this, we're gonna have[n]to rough 'em up--Um, I guess that's not[n]an option, huh...[n][w][e]
+[s]What should we do, then...?[n][w][e]
+[s][f 4 7 0 0 0]> You should ask the others for their[n]opinion...[n][hideSpeaker][e]
+
+[msg MSG_NPC_YUKIKO_01 [Yukiko]]
+[s][bup 4 4 65535 1]...I'm a little tired. I'm not used to[n]striking up conversations with people[n]I don't know...[n][w][e]
+[s][bup 4 5 65535 1]S-Sorry! I know you're trying so hard,[n][fName]-kun![n][w][e]
+[s][bup 4 1 65535 1]I... I'll ask around a bit more in[n]the shopping district.[n][w][e]
+
+[msg MSG_NPC_YUKIKO_01_HINT [Yukiko]]
+[s][bup 4 1 65535 1]Paparazzi, huh...?[n]Idols have it tough, don't they?[n][w][e]
+[s][bup 4 2 65535 1]Okay. I'm going to try my best and help[n]you find information, too![n][w][e]
+

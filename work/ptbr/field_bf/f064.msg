@@ -1,0 +1,25 @@
+[sel YESNO_SEL top]
+[s]Sim[e]
+[s]Não[e]
+
+[msg NAM_104 [Rise]]
+[s]......![n][w][e]
+[s]Estou ouvindo ela![n][w][e]
+[s]Essa deve ser a voz da Nanako-chan![n][w][e]
+[s]......[n][w][e]
+[s]Ela está dizendo alguma coisa....[n][w][e]
+[s]Mas está baixo demais para entender...[n][w][e]
+[s]Senpai, por favor, descubra de onde[n]a voz está vindo![n][w][e]
+
+[msg NAM_107_1 [Man's voice]]
+[s]Eu...[n][w][e]
+[s]Eu descobri o novo mundo...[n][w][e]
+[s]Eu preciso salvar as pessoas...[n][w][e]
+[s]Sim, só eu posso...[n][w][e]
+
+[msg NAM_107_2 [Rise]]
+[s]A voz está ficando mais perto![n][w][e]
+[s]Estamos quase lá. Aguenta firme, Senpai![n][w][e]
+
+[msg TEST_MSG]
+[s][x 0x80 0x9E]テスト[n][w][e]

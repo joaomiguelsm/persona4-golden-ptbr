@@ -1,0 +1,35 @@
+# Copyrighted game dumps, decrypted/extracted assets, and built CPKs (DO NOT COMMIT)
+PCSE00120/
+decrypted/
+extracted/
+output/
+tools/
+
+# Binary / intermediate build artifacts
+work/compiled/
+work/staging/
+work/patched/
+work/inspect/
+work/verify_cpk/
+work/audit_init_free/
+work/audit_title/
+work/audit_arcs/
+work/en/
+work/font_preview.png
+
+# Logs & Python cache
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Ignore any stray compiled/binary files under work/
+work/build/
+work/pilot/
+work/ptbr_compiled/
+*.bmd
+*.bf
+*.pm1
+*.cpk
+*.png

@@ -1,0 +1,18 @@
+[msg MSG_000 [[x 0x80 0x80]]]
+[s]> Seu quarto...[n][w][e]
+[s]> Você chamou Naoto aqui...[n][w][e]
+
+[msg MSG_001 [Naoto]]
+[s][bup 7 8 65535 1]E-Eu já disse antes...[n][w][e]
+[s]V-Você está perto demais...[n][w][e]
+[s]......[n][w][e]
+[s]......[n][w][e]
+[s]Bem...[n][w][e]
+[s][vp 1 0 0 1269]Errr...[n][w][e]
+[s]......[n][w][e]
+
+[msg MSG_002]
+[s]> Você passou um longo tempo com Naoto.[n][w][e]
+[s]> Você sente que o forte laço que tem[n]com Naoto é insubstituível...[n][w][e]
+[s]> ......[n][w][e]
+[s]> Escureceu, então você acompanhou Naoto[n]até a casa dela...[n][w][e]

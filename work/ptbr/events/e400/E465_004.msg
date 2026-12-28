@@ -1,0 +1,5 @@
+[msg MSG_000]
+[s][vp 1 0 0 0]> A neblina da cidade e a neblina do[n]outro mundo se dissiparam por completo.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]> O coração humano tem força para[n]brilhar através das nuvens de mentiras e[n]incertezas.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]> Você e seus amigos provaram esse fato.[n][vAuto 65535][w][e]
+[s][vp 1 0 0 0]> E isso permanecerá verdadeiro até o[n]fim dos tempos...[n][vAuto 65535][w][e]

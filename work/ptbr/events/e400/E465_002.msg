@@ -1,0 +1,12 @@
+[msg MSG_000]
+[s]> Você vai morar nesta cidade por um[n]ano, a partir de hoje...[n][w][e]
+[s]> Você se pergunta se vai ficar tudo[n]bem...[n][w][e]
+[s]> As aulas começam amanhã. É melhor ir[n]logo dormir.[n][w][e]
+[s]> ......[n][w][e]
+
+[msg MSG_001]
+[s]> ......!?[n][w][e]
+[s]> O que é isso...?[n][w][e]
+[s]> O lugar está coberto por uma neblina[n]densa...[n][w][e]
+[s]> ......[n][w][e]
+[s]> Tudo o que você pode fazer agora é[n]seguir em frente...[n][w][e]

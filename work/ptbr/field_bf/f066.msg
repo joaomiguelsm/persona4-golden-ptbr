@@ -1,0 +1,56 @@
+[sel YESNO_SEL top]
+[s]Sim[e]
+[s]Não[e]
+
+[msg ADA_122_1 [Rise]]
+[s]Hm...?[n][w][e]
+[s]...Hã?[n][w][e]
+[s]É, onde a gente tá? Calma aí, pera...[n][w][e]
+[s]......[n][w][e]
+[s]*arfa*[n][w][e]
+[s]Senpai, não acho nenhuma saída![n][w][e]
+[s]Ai, não... E agora, o que a gente faz...?[n][w][e]
+
+[msg ADA_122_2 [Voz de Adachi]]
+[s]Viram só?[n][w][e]
+[s]Eu avisei. Estudante tem que ir pra casa[n]e estudar.[n][w][e]
+[s]Por que não me escutam...? Vocês nunca[n]vão virar cidadãos de bem se continuarem[n]desse jeito.[n][w][e]
+[s]Bom, divirtam-se aí dentro.[n][w][e]
+
+[msg ADA_125_FIRST [Voz de Adachi]]
+[s]Ah, vocês ainda estão aí?[n][w][e]
+[s]Esse lugar é surpreendentemente chato,[n]sabem... Que tal a gente brincar de um[n]jogo pra passar o tempo?[n][w][e]
+[s]Deixa eu ver...[n][w][e]
+[s]Que tal assim!?[n][w][e]
+[s]Vocês não podem encontrar as Sombras[n]aqui.[n][w][e]
+[s]Tentem chegar até mim sem nenhuma Sombra[n]pegar vocês![n][w][e]
+[s]Preparar, apontar, já![n][w][e]
+
+[msg ADA_125_MISS [Voz de Adachi]]
+[s]Voltando pra mais?[n][w][e]
+[s]Tá bom... Vou explicar as regras só mais[n]uma vez, beleza?[n][w][e]
+[s]Vocês não podem encontrar[n]nenhuma Sombra.[n][w][e]
+[s]Tentem chegar até mim sem nenhuma Sombra[n]pegar vocês![n][w][e]
+[s]É isso. Boa sorte, haha![n][w][e]
+
+[msg ADA_125 [Rise]]
+[s]Que saco! Ai, ele me tira do sério![n][w][e]
+[s]Eu nunca vou perdoar ele por isso![n][w][e]
+
+[msg ADA_128 [Rise]]
+[s]Hã...? Um beco sem saída...?[n][w][e]
+[s]Hm? Tem alguma coisa no centro[n]dessa área![n][w][e]
+[s]Pronto, Senpai!?[n][w][e]
+
+[msg THIS_IS_HOLE]
+[s]> Tem um buraco no chão...[n][w][e]
+
+[msg HOLE_IN_OK]
+[s]> Pular?[n][w][e]
+
+[msg TEST_MSG]
+[s][x 0x80 0x9E]テスト[n][w][e]
+
+[msg DEBUG_CHK_NPC]
+[s]ハイ[x 0x80 0x9A][var 0][n]ロー[x 0x80 0x9A][var 1][n]配置可能な[x 0x80 0xAE][x 0x80 0xB0][x 0x80 0xA3]の数[x 0x80 0x9A][var 2][n][w][e]
+[s]陽介[x 0x80 0x9A][var 3][x 0x80 0x80][x 0x80 0x8F][x 0x80 0x80]千枝[x 0x80 0x9A][var 4][x 0x80 0x80][x 0x80 0x8F][x 0x80 0x80]雪子[x 0x80 0x9A][var 5][n]完二[x 0x80 0x9A][var 6][x 0x80 0x80][x 0x80 0x8F][x 0x80 0x80]直斗[x 0x80 0x9A][var 7][x 0x80 0x80][x 0x80 0x8F][x 0x80 0x80]クマ[x 0x80 0x9A][var 8][n]キツネ[x 0x80 0x9A][var 9][x 0x80 0x80][x 0x80 0x80][x 0x80 0x88]それぞれの配置階層[x 0x80 0x89][n][w][e]
