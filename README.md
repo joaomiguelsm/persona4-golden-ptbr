@@ -18,7 +18,7 @@ Projeto comunitário sem fins lucrativos de localização de **Persona 4 Golden 
   - `PRESS_ANY_BUTTONmoji.tmx` → `APERTE QUALQUER BOTÃO`
   - `p4g_menu01spr.spr` → `NOVO JOGO`, `CARREGAR`, `OPÇÕES`, `CANAIS DE TV`
 - **Fonte acentuada PT-BR (`scripts/patch_font.py`):** patch em `font0.fnt` com 24 glifos acentuados (`áéíóúãõçâêôàÁÉÍÓÚÃÕÇÂÊÔÀ`) e charset `P4_PTBR`.
-- **Terminologia:** alinhada ao padrão oficial PT-BR de *Persona 3 Reload* (`Vínculo Social`, `Velvet Room`, `Ataque Total`, `Sombras`, `Persona`, `Hora das Cartas`, `Mais Um`, `Fraqueza` / `Resiste` / `Anular` / `Repelir` / `Drenar`). Consulte [work/glossario_ptbr.md](work/glossario_ptbr.md).
+- **Base terminológica (Persona 3 Reload):** a tradução também teve como base a localização oficial em PT-BR de **Persona 3 Reload**, adotando sua terminologia e estilo para manter consistência com a franquia (`Vínculo Social`, `Velvet Room`, `Ataque Total`, `Sombras`, `Persona`, `Hora das Cartas`, `Mais Um`, `Fraqueza` / `Resiste` / `Anular` / `Repelir` / `Drenar`, e os nomes oficiais dos Arcanos Maiores). Consulte [work/glossario_ptbr.md](work/glossario_ptbr.md).
 
 ## Estrutura do repositório
 - `work/ptbr/` — todos os scripts `.msg` traduzidos para PT-BR
